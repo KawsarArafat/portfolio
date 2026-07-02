@@ -2,11 +2,17 @@ import React, { useState } from 'react'
 import '../App.css'
 import image2 from '../assets/waste.jpg'
 import image1 from '../assets/image.png'
-import picture from '../assets/picture.jpeg'
 import venue from '../assets/venue.jpg'
 import lpg from '../assets/lpg.jpg'
-
 import car from '../assets/car.jpg'
+
+const projectImages = {
+  shopEase: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=360&fit=crop',
+  portfolio: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=360&fit=crop',
+  pdfReader: 'https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=600&h=360&fit=crop',
+  ticTacToe: 'https://images.unsplash.com/photo-1773101883585-4e89e20c7321?w=600&h=360&fit=crop&auto=format',
+  rockPaperScissors: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&h=360&fit=crop',
+}
 
 const cardData = [
   {
@@ -23,14 +29,46 @@ const cardData = [
     // link: "https://github.com/yourusername/galaxy-explorer"
   },
   {
+    title: "ShopEase",
+    description: "A full-stack e-commerce application with separate owner and buyer authentication flows, product management, browsing, purchasing, and order history.",
+    details: [
+      "Node.js, Express.js, MongoDB",
+      "JWT and bcrypt authentication",
+      "Product management with image uploads",
+      "Browse, filter, purchase, and order history"
+    ],
+    image: projectImages.shopEase,
+  },
+  {
+    title: "Portfolio",
+    description: "A concise showcase of my creative and technical projects, blending design, development and innovation.",
+    details: [
+      "React",
+      "Next.js",
+      "CSS"
+    ],
+    image: projectImages.portfolio,
+  },
+  {
+    title: "PDF Reader (RAG) Offline PDF Assistant",
+    description: "Retrieval-Augmented Generation based assistant that retrieves relevant information from PDFs and answers questions using a local language model.",
+    details: [
+      "HTML and JavaScript",
+      "LM Studio and FAISS",
+      "HuggingFace integration",
+      "Next.js based workflow"
+    ],
+    image: projectImages.pdfReader,
+  },
+  {
     title: "EnviroLink",
     description: " A Smart Waste Management System leverages advanced technologies to enhance the efficiency, cost effectiveness, and sustainability of waste collection and disposal processes,",
     details: [
-        "Route optimization",
-        "User feedback system",
-        "Data analytics",
-        "Mobile-friendly",
-        " Technology: HTML,CSS,JavaScript,Node Js,Express Js,Oracle"
+      "Route optimization",
+      "User feedback system",
+      "Data analytics",
+      "Mobile-friendly",
+      " Technology: HTML,CSS,JavaScript,Node Js,Express Js,Oracle"
     ],
     image: image2,
     // link: "https://github.com/yourusername/star-mapper"
@@ -49,6 +87,28 @@ const cardData = [
     // link: "https://github.com/yourusername/cosmos-gallery"
   },
   {
+    title: "VenueVista (Mobile)",
+    description: "A Flutter-based sports ground booking and management application with discovery, booking, review, owner/admin dashboards, analytics, and payments.",
+    details: [
+      "Flutter (Dart)",
+      "Supabase and REST APIs",
+      "PDF generation",
+      "Google Maps integration"
+    ],
+    image: venue,
+  },
+  {
+    title: "Smart Parking System",
+    description: "Arduino-based smart parking system that tells the driver where to park the car before entering the parking lot.",
+    details: [
+      "Arduino Uno",
+      "Ultrasonic sensor",
+      "LED screen",
+      "Servo motor"
+    ],
+    image: car,
+  },
+  {
     title: "LPG leakage detector",
     description: " The LPG Gas Leakage Detector using Arduino is an innovative safety device that swiftly detects LPG leaks, triggers an alarm, and automatically activates a fan to disperse the gas, ensuring maximum protection against potential hazards.",
     details: [
@@ -56,10 +116,30 @@ const cardData = [
       "Alarm system",
       "Automatic fan activation",
       "Compact design",
-      "Technology: Arduino, MQ-6 sensor, Buzzer, Fan"  
+      "Technology: Arduino, MQ-6 sensor, Buzzer, Fan"
     ],
     image: lpg,
     // link: "https://github.com/yourusername/astro-news"
+  },
+  {
+    title: "Tic Tac Toe Game",
+    description: "A simple browser-based game created with HTML, CSS, and JavaScript.",
+    details: [
+      "Interactive game logic",
+      "HTML, CSS, JavaScript",
+      "Lightweight UI"
+    ],
+    image: projectImages.ticTacToe,
+  },
+  {
+    title: "Rock Paper Scissors Game",
+    description: "A fun browser game built with HTML, CSS, and JavaScript.",
+    details: [
+      "Simple interactive gameplay",
+      "HTML, CSS, JavaScript",
+      "Responsive design"
+    ],
+    image: projectImages.rockPaperScissors,
   },
   {
     title: " DIY Fire Fighting Robot",
