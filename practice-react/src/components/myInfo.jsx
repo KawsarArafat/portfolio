@@ -44,7 +44,7 @@ const myInfo = () => {
                 <div className="add_pic">
                     <div className="add_button">
                         <a
-                            href="/KawsarArafat-CV.pdf"
+                            href={`${import.meta.env.BASE_URL}KawsarArafat-CV.pdf`}
                             download="KawsarArafat-CV.pdf"
                             className="download_button1"
                         >
